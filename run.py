@@ -21,7 +21,7 @@ if __name__ == "__main__":
     parser.add_argument('--random_type', default='random')
     parser.add_argument('--num_instances', type=int, default=30)
     parser.add_argument('--epochs', type=int, default=200)
-    parser.add_argument('--R', type=int, default=10)
+    parser.add_argument('--R', type=int, default=100)
     parser.add_argument('--patience', type=int, default=10)
 
     # model parameters
